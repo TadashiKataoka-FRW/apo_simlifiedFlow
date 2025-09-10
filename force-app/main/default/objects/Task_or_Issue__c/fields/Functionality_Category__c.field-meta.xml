@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Functionality_Category__c</fullName>
+    <label>Functionality Category</label>
+    <required>true</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Participants Management</fullName>
+                <default>false</default>
+                <label>Participants Management</label>
+            </value>
+            <value>
+                <fullName>Resource Persons Management</fullName>
+                <default>false</default>
+                <label>Resource Persons Management</label>
+            </value>
+            <value>
+                <fullName>SAP (ByD) Connectivity</fullName>
+                <default>false</default>
+                <label>SAP (ByD) Connectivity</label>
+            </value>
+            <value>
+                <fullName>Event Management</fullName>
+                <default>false</default>
+                <label>Event Management</label>
+            </value>
+            <value>
+                <fullName>Cross-event management</fullName>
+                <default>false</default>
+                <label>Cross-event management</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

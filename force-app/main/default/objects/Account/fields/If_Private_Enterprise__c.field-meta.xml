@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>If_Private_Enterprise__c</fullName>
+    <label>If Private Enterprise</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Type_of_Organization__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>SME</fullName>
+                <default>false</default>
+                <label>SME</label>
+            </value>
+            <value>
+                <fullName>Non-SME</fullName>
+                <default>false</default>
+                <label>Non-SME</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Govt. Ministry/Agency</controllingFieldValue>
+            <controllingFieldValue>State/Local Govt.</controllingFieldValue>
+            <controllingFieldValue>University/Institution</controllingFieldValue>
+            <controllingFieldValue>International Organization</controllingFieldValue>
+            <controllingFieldValue>NGO/Association</controllingFieldValue>
+            <controllingFieldValue>National Productivity Organization</controllingFieldValue>
+            <controllingFieldValue>Private Enterprise</controllingFieldValue>
+            <valueName>SME</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Govt. Ministry/Agency</controllingFieldValue>
+            <controllingFieldValue>State/Local Govt.</controllingFieldValue>
+            <controllingFieldValue>University/Institution</controllingFieldValue>
+            <controllingFieldValue>International Organization</controllingFieldValue>
+            <controllingFieldValue>NGO/Association</controllingFieldValue>
+            <controllingFieldValue>National Productivity Organization</controllingFieldValue>
+            <controllingFieldValue>Private Enterprise</controllingFieldValue>
+            <valueName>Non-SME</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

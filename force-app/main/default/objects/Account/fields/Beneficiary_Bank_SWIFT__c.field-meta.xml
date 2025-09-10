@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Beneficiary_Bank_SWIFT__c</fullName>
+    <description>Identifies banks and contains either 8 or 11 numerals and letters. Because financial institutions are often consolidated or cease operations, it is possible that the SWIFT code for your bank has recently been changed. Please confirm the code and update it if necessary.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>8 to 11 digit code containing capitalized alphabets and numeric characters to identify a bank. Please confirm the code with your bank. Due to consolidations or closures of financial institutions, it is possible that the SWIFT code for your</inlineHelpText>
+    <label>Beneficiary Bank SWIFT</label>
+    <length>120</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

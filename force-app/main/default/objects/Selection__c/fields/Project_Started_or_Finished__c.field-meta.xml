@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Project_Started_or_Finished__c</fullName>
+    <formula>Project__r.Start_Date__c  &lt;=  TODAY()</formula>
+    <label>Project Started or Finished</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

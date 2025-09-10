@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Beneficiary_Bank_IBAN__c</fullName>
+    <description>Required for EU financial institutions. 34-digit number for receiving fund transfers. Please be aware that fund transfers to countries that require IBAN codes cannot be made without the full IBAN code.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Maximum of 34-digit code containing capitalized alphabets and numeric characters to identify a bank account. Please be aware that fund transfers to countries that require IBAN codes cannot be made without the full IBAN code.</inlineHelpText>
+    <label>Beneficiary Bank IBAN</label>
+    <length>120</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

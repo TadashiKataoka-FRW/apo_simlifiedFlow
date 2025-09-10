@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>LAc_OnlineandLocal_Mailing_List</fullName>
+    <booleanFilter>1 AND 2 AND 3</booleanFilter>
+    <columns>Country_of_Residence_Lookup_for_Flow__c</columns>
+    <columns>NAME</columns>
+    <columns>Letter_Destination__c</columns>
+    <columns>CountryMaster__c</columns>
+    <columns>Program__c</columns>
+    <columns>Status__c</columns>
+    <columns>LAc_Remarks__c</columns>
+    <columns>LAc_Sent__c</columns>
+    <columns>Time_Zone__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Status__c</field>
+        <operation>equals</operation>
+        <value>Approval by Program Head</value>
+    </filters>
+    <filters>
+        <field>Modality__c</field>
+        <operation>notContain</operation>
+        <value>Multicountry</value>
+    </filters>
+    <filters>
+        <field>LAc_Sent__c</field>
+        <operation>equals</operation>
+        <value>0</value>
+    </filters>
+    <label>LAc for F2F Local and Online</label>
+</ListView>

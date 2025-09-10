@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Type_of_Organization__c</fullName>
+    <label>Type of Organization</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Govt. Ministry/Agency</fullName>
+                <default>false</default>
+                <label>Govt. Ministry/Agency</label>
+            </value>
+            <value>
+                <fullName>State/Local Govt.</fullName>
+                <default>false</default>
+                <label>State/Local Govt.</label>
+            </value>
+            <value>
+                <fullName>University/Institution</fullName>
+                <default>false</default>
+                <label>University/Institution</label>
+            </value>
+            <value>
+                <fullName>International Organization</fullName>
+                <default>false</default>
+                <label>International Organization</label>
+            </value>
+            <value>
+                <fullName>NGO/Association</fullName>
+                <default>false</default>
+                <label>NGO/Association</label>
+            </value>
+            <value>
+                <fullName>National Productivity Organization</fullName>
+                <default>false</default>
+                <label>National Productivity Organization</label>
+            </value>
+            <value>
+                <fullName>Private Enterprise</fullName>
+                <default>false</default>
+                <label>Private Enterprise</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

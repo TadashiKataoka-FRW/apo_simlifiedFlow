@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PerDiemAllowance__c</fullName>
+    <defaultValue>&quot;To be met by the APO/implementing organization&quot;</defaultValue>
+    <label>PerDiemAllowance</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>To be met by the APO</fullName>
+                <default>false</default>
+                <label>To be met by the APO</label>
+            </value>
+            <value>
+                <fullName>To be met by implementing organization</fullName>
+                <default>false</default>
+                <label>To be met by implementing organization</label>
+            </value>
+            <value>
+                <fullName>To be met by delegate</fullName>
+                <default>false</default>
+                <label>To be met by delegate</label>
+            </value>
+            <value>
+                <fullName>To be met by participant</fullName>
+                <default>false</default>
+                <label>To be met by participant</label>
+            </value>
+            <value>
+                <fullName>Not Applicable</fullName>
+                <default>false</default>
+                <label>Not Applicable</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

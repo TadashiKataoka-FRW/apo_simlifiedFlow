@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Programs_cannot_be_longer_than_14_days</fullName>
+    <active>false</active>
+    <errorConditionFormula>End_Date__c - Start_Date__c &gt;= 14</errorConditionFormula>
+    <errorDisplayField>End_Date__c</errorDisplayField>
+    <errorMessage>Events cannot be longer than 14 days.</errorMessage>
+</ValidationRule>

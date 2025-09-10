@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Color_Code__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF(
+  NOT(
+    OR(
+      Modality__c = &quot;On-line&quot;, 
+      Modality__c = &quot;Online&quot;, 
+      Modality__c = &quot;Face to face&quot;, 
+      Modality__c = &quot;Face-to-face&quot;,
+      Modality__c = &quot;Hybrid&quot;,
+      Modality__c = &quot;Hybrid Multicountry&quot;,
+      Modality__c = &quot;Hybrid In-country&quot;,
+      Modality__c = &quot;Digital Learning&quot;
+    )
+  ),
+  &quot;&quot;,
+  IF(
+    ISBLANK(Closing_Date__c), 
+    &quot;Closing Date is Blank&quot;,
+    IF(
+      Closing_Date__c &lt;= TODAY(), 
+      &quot;🟥&quot;,
+      IF(
+        Closing_Date__c - TODAY() &lt;= 14, 
+        &quot;🟨&quot;, 
+        &quot;🟩&quot;
+      )
+    )
+  )
+)</formula>
+    <label>Color Code</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

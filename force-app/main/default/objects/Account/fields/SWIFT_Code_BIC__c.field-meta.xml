@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SWIFT_Code_BIC__c</fullName>
+    <externalId>false</externalId>
+    <inlineHelpText>Identifies banks and contains either 8 or 11 numerals and letters. Because financial institutions are often consolidated or cease operations, it is possible that the SWIFT code for your bank has recently been changed. Please confirm the code and update it if necessary.</inlineHelpText>
+    <label>SWIFT Code (BIC)</label>
+    <length>11</length>
+    <required>false</required>
+    <trackFeedHistory>true</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

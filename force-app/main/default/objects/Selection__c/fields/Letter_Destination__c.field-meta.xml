@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Letter_Destination__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF(TEXT(Candidate__r.repNPO__r.Letter_Destination__c)= &apos;Participants Only&apos;,  Candidate__r.PersonContact.Email , 
+IF(TEXT(Candidate__r.repNPO__r.Letter_Destination__c)= &apos;NPO Only&apos;, Candidate__r.repNPO__r.NPO_Implementing_org_Email__c,
+IF(TEXT(Candidate__r.repNPO__r.Letter_Destination__c)= &apos;Both Participants and NPO&apos;,
+Candidate__r.PersonContact.Email&amp;&apos;,&apos;&amp; Candidate__r.repNPO__r.NPO_Implementing_org_Email__c,
+&apos;&apos;)))</formula>
+    <label>Letter Destination</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

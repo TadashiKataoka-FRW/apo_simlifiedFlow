@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Country_of_Residence_Lookup_for_Flow__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <label>Country of Residence</label>
+    <lookupFilter>
+        <active>true</active>
+        <filterItems>
+            <field>CountryMaster__c.NPO_Country__c</field>
+            <operation>equals</operation>
+            <value>True</value>
+        </filterItems>
+        <isOptional>false</isOptional>
+    </lookupFilter>
+    <referenceTo>CountryMaster__c</referenceTo>
+    <relationshipLabel>Selection (Country of Residence (Lookup for Flow))</relationshipLabel>
+    <relationshipName>Selection1</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

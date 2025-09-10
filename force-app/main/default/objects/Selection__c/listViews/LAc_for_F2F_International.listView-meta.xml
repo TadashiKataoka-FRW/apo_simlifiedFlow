@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>LAc_for_F2F_International</fullName>
+    <booleanFilter>1 AND 2</booleanFilter>
+    <columns>Country_of_Residence__c</columns>
+    <columns>NAME</columns>
+    <columns>Program__c</columns>
+    <columns>Status__c</columns>
+    <columns>Modality__c</columns>
+    <columns>LAc_Sent__c</columns>
+    <columns>LAc_Remarks__c</columns>
+    <columns>Letter_Destination__c</columns>
+    <columns>CountryMaster__c</columns>
+    <columns>Time_Zone__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Status__c</field>
+        <operation>equals</operation>
+        <value>Approval by Program Head,Survey Sent,Survey Answered,Certificate Sent</value>
+    </filters>
+    <filters>
+        <field>Modality__c</field>
+        <operation>contains</operation>
+        <value>Face-to-face</value>
+    </filters>
+    <label>LAc for F2F International (Revision)</label>
+</ListView>

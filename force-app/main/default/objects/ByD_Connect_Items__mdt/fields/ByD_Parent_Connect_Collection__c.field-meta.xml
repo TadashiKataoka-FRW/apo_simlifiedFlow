@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ByD_Parent_Connect_Collection__c</fullName>
+    <fieldManageability>SubscriberControlled</fieldManageability>
+    <label>ByD_Parent_Connect_Collection</label>
+    <referenceTo>ByD_Connect_Collection__mdt</referenceTo>
+    <relationshipLabel>ByD_Connect_Items (ByD_Parent_Connect_Collection)</relationshipLabel>
+    <relationshipName>ByD_Parent_Connect_Items</relationshipName>
+    <required>false</required>
+    <type>MetadataRelationship</type>
+    <unique>false</unique>
+</CustomField>

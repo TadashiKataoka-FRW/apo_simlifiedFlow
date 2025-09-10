@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>All_NPO_Candidates</fullName>
+    <columns>NAME</columns>
+    <columns>Status__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Status__c</field>
+        <operation>equals</operation>
+        <value>Selected by NPO</value>
+    </filters>
+    <label>All NPO Candidates</label>
+    <sharedTo>
+        <group>NPO_Staff</group>
+    </sharedTo>
+</ListView>

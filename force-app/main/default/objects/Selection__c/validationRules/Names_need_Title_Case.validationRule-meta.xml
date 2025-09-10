@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Names_need_Title_Case</fullName>
+    <active>false</active>
+    <description>Fires if users input names in all uppercase letter or all in lowercase letters.</description>
+    <errorConditionFormula>IF(NOT(ISBLANK(Middle_Name__c)),
+OR(
+First_Name__c == UPPER(First_Name__c),
+First_Name__c == LOWER(First_Name__c),
+Middle_Name__c == UPPER(Middle_Name__c),
+Middle_Name__c == LOWER(Middle_Name__c),
+Last_Name__c == UPPER(Last_Name__c),
+Last_Name__c == LOWER(Last_Name__c)
+),
+OR(
+First_Name__c == UPPER(First_Name__c),
+First_Name__c == LOWER(First_Name__c),
+Last_Name__c == UPPER(Last_Name__c),
+Last_Name__c == LOWER(Last_Name__c)
+)
+)</errorConditionFormula>
+    <errorMessage>Include one capital letter at the beginning of each name.
+Example: Jane Mary Doe (not &quot;JANE MARY DOE&quot; or &quot;jane mary doe&quot;)</errorMessage>
+</ValidationRule>

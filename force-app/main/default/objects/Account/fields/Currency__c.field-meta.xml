@@ -1,0 +1,847 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Currency__c</fullName>
+    <label>Currency</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>JPY</fullName>
+                <default>false</default>
+                <label>Japanese Yen (JPY)</label>
+            </value>
+            <value>
+                <fullName>USD</fullName>
+                <default>false</default>
+                <label>US Dollars (USD)</label>
+            </value>
+            <value>
+                <fullName>Albanian Lek (ALL)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Albanian Lek (ALL)</label>
+            </value>
+            <value>
+                <fullName>Algerian Dinar (DZD)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Algerian Dinar (DZD)</label>
+            </value>
+            <value>
+                <fullName>Angolan Kwanza (AOA)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Angolan Kwanza (AOA)</label>
+            </value>
+            <value>
+                <fullName>Antillian Guilder (ANG)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Antillian Guilder (ANG)</label>
+            </value>
+            <value>
+                <fullName>Armenian Dram (AMD)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Armenian Dram (AMD)</label>
+            </value>
+            <value>
+                <fullName>Aruban Guilder (AWG)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Aruban Guilder (AWG)</label>
+            </value>
+            <value>
+                <fullName>Australian Dollar (AUD)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Australian Dollar (AUD)</label>
+            </value>
+            <value>
+                <fullName>Azerbaijani manat (AZN)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Azerbaijani manat (AZN)</label>
+            </value>
+            <value>
+                <fullName>Bahamian Dollar (BSD)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Bahamian Dollar (BSD)</label>
+            </value>
+            <value>
+                <fullName>Bahraini Dinar (BHD)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Bahraini Dinar (BHD)</label>
+            </value>
+            <value>
+                <fullName>Bangladesh Taka (BDT)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Bangladesh Taka (BDT)</label>
+            </value>
+            <value>
+                <fullName>Barbados Dollar (BBD)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Barbados Dollar (BBD)</label>
+            </value>
+            <value>
+                <fullName>Belize Dollar (BZD)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Belize Dollar (BZD)</label>
+            </value>
+            <value>
+                <fullName>Bermudian Dollar (BMD)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Bermudian Dollar (BMD)</label>
+            </value>
+            <value>
+                <fullName>Bolivia Boliviano (BOB)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Bolivia Boliviano (BOB)</label>
+            </value>
+            <value>
+                <fullName>Bosnia and Herzegovina Convertible Marks (BAM)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Bosnia and Herzegovina Convertible Marks (BAM)</label>
+            </value>
+            <value>
+                <fullName>Botswana Pula (BWP)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Botswana Pula (BWP)</label>
+            </value>
+            <value>
+                <fullName>Brazilian Real (BRL)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Brazilian Real (BRL)</label>
+            </value>
+            <value>
+                <fullName>Brunei Dollar (BND)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Brunei Dollar (BND)</label>
+            </value>
+            <value>
+                <fullName>CFA Franc BCEAO (XOF)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>CFA Franc BCEAO (XOF)</label>
+            </value>
+            <value>
+                <fullName>CFA Franc BEAC (XAF)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>CFA Franc BEAC (XAF)</label>
+            </value>
+            <value>
+                <fullName>CFP Franc (XPF)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>CFP Franc (XPF)</label>
+            </value>
+            <value>
+                <fullName>Cambodia Riel (KHR)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Cambodia Riel (KHR)</label>
+            </value>
+            <value>
+                <fullName>Canadian Dollar (CAD)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Canadian Dollar (CAD)</label>
+            </value>
+            <value>
+                <fullName>Cape Verdi Escudo (CVE)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Cape Verdi Escudo (CVE)</label>
+            </value>
+            <value>
+                <fullName>Cayman Islands Dollar (KYD)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Cayman Islands Dollar (KYD)</label>
+            </value>
+            <value>
+                <fullName>Chilean Peso (CLP)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Chilean Peso (CLP)</label>
+            </value>
+            <value>
+                <fullName>Colombian Peso (COP)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Colombian Peso (COP)</label>
+            </value>
+            <value>
+                <fullName>Comoro Franc (KMF)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Comoro Franc (KMF)</label>
+            </value>
+            <value>
+                <fullName>Costa Rican Colon (CRC)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Costa Rican Colon (CRC)</label>
+            </value>
+            <value>
+                <fullName>Cuban Peso (CUP)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Cuban Peso (CUP)</label>
+            </value>
+            <value>
+                <fullName>Czech Koruna (CZK)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Czech Koruna (CZK)</label>
+            </value>
+            <value>
+                <fullName>Danish Krone (DKK)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Danish Krone (DKK)</label>
+            </value>
+            <value>
+                <fullName>Djibouti Franc (DJF)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Djibouti Franc (DJF)</label>
+            </value>
+            <value>
+                <fullName>Dominican Republic Peso (DOP)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Dominican Republic Peso (DOP)</label>
+            </value>
+            <value>
+                <fullName>East Caribbean Dollar (XCD)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>East Caribbean Dollar (XCD)</label>
+            </value>
+            <value>
+                <fullName>Egyptian Pound (EGP)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Egyptian Pound (EGP)</label>
+            </value>
+            <value>
+                <fullName>El Salvador Colón (SVC)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>El Salvador Colón (SVC)</label>
+            </value>
+            <value>
+                <fullName>Ethiopian Birr (ETB)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Ethiopian Birr (ETB)</label>
+            </value>
+            <value>
+                <fullName>Euro (EUR)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Euro (EUR)</label>
+            </value>
+            <value>
+                <fullName>Falkland Islands Pound (FKP)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Falkland Islands Pound (FKP)</label>
+            </value>
+            <value>
+                <fullName>Fiji Dollar (FJD)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Fiji Dollar (FJD)</label>
+            </value>
+            <value>
+                <fullName>Gambia Delasi (GMD)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Gambia Delasi (GMD)</label>
+            </value>
+            <value>
+                <fullName>Georgian Lari (GEL)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Georgian Lari (GEL)</label>
+            </value>
+            <value>
+                <fullName>Ghanaian Cedi (3rd) (GHS)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Ghanaian Cedi (3rd) (GHS)</label>
+            </value>
+            <value>
+                <fullName>Gibraltar Pound (GIP)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Gibraltar Pound (GIP)</label>
+            </value>
+            <value>
+                <fullName>Guatemala Quetzal (GTQ)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Guatemala Quetzal (GTQ)</label>
+            </value>
+            <value>
+                <fullName>Guinea Franc (GNF)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Guinea Franc (GNF)</label>
+            </value>
+            <value>
+                <fullName>Guyanese Dollar (GYD)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Guyanese Dollar (GYD)</label>
+            </value>
+            <value>
+                <fullName>Haitian Gourde (HTG)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Haitian Gourde (HTG)</label>
+            </value>
+            <value>
+                <fullName>Honduras Lempira (HNL)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Honduras Lempira (HNL)</label>
+            </value>
+            <value>
+                <fullName>Hong Kong Dollar (HKD)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Hong Kong Dollar (HKD)</label>
+            </value>
+            <value>
+                <fullName>Hungarian Forint (HUF)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Hungarian Forint (HUF)</label>
+            </value>
+            <value>
+                <fullName>Iceland Krona (ISK)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Iceland Krona (ISK)</label>
+            </value>
+            <value>
+                <fullName>Indian Rupee (INR)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Indian Rupee (INR)</label>
+            </value>
+            <value>
+                <fullName>Indonesian Rupiah (IDR)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Indonesian Rupiah (IDR)</label>
+            </value>
+            <value>
+                <fullName>Iraqi Dinar (IQD)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Iraqi Dinar (IQD)</label>
+            </value>
+            <value>
+                <fullName>Jamaican Dollar (JMD)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Jamaican Dollar (JMD)</label>
+            </value>
+            <value>
+                <fullName>Jordanian Dinar (JOD)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Jordanian Dinar (JOD)</label>
+            </value>
+            <value>
+                <fullName>Kazakhstani Tenge (KZT)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Kazakhstani Tenge (KZT)</label>
+            </value>
+            <value>
+                <fullName>Kenyan Shilling (KES)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Kenyan Shilling (KES)</label>
+            </value>
+            <value>
+                <fullName>Kuwaiti Dinar (KWD)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Kuwaiti Dinar (KWD)</label>
+            </value>
+            <value>
+                <fullName>Kyrgyzstan Som (KGS)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Kyrgyzstan Som (KGS)</label>
+            </value>
+            <value>
+                <fullName>Laos Kip (LAK)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Laos Kip (LAK)</label>
+            </value>
+            <value>
+                <fullName>Lebanese Pound (LBP)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Lebanese Pound (LBP)</label>
+            </value>
+            <value>
+                <fullName>Libyan Dinar (LYD)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Libyan Dinar (LYD)</label>
+            </value>
+            <value>
+                <fullName>Macau Pataca (MOP)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Macau Pataca (MOP)</label>
+            </value>
+            <value>
+                <fullName>Macedonian Denar (MKD)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Macedonian Denar (MKD)</label>
+            </value>
+            <value>
+                <fullName>Malawi Kwacha (MWK)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Malawi Kwacha (MWK)</label>
+            </value>
+            <value>
+                <fullName>Malaysian Ringgit (MYR)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Malaysian Ringgit (MYR)</label>
+            </value>
+            <value>
+                <fullName>Maldives Rufiyaa (MVR)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Maldives Rufiyaa (MVR)</label>
+            </value>
+            <value>
+                <fullName>Mauritania Ouguiya (MRU)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Mauritania Ouguiya (MRU)</label>
+            </value>
+            <value>
+                <fullName>Mauritius Rupee (MUR)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Mauritius Rupee (MUR)</label>
+            </value>
+            <value>
+                <fullName>Mexican Peso (MXN)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Mexican Peso (MXN)</label>
+            </value>
+            <value>
+                <fullName>Moldovia Leu (MDL)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Moldovia Leu (MDL)</label>
+            </value>
+            <value>
+                <fullName>Mongolia Tugrik (MNT)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Mongolia Tugrik (MNT)</label>
+            </value>
+            <value>
+                <fullName>Moroccan Dirham (MAD)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Moroccan Dirham (MAD)</label>
+            </value>
+            <value>
+                <fullName>Mozambican Metical (MZN)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Mozambican Metical (MZN)</label>
+            </value>
+            <value>
+                <fullName>Myanmar Kyat (MMK)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Myanmar Kyat (MMK)</label>
+            </value>
+            <value>
+                <fullName>Namibian Dollar (NAD)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Namibian Dollar (NAD)</label>
+            </value>
+            <value>
+                <fullName>Nepalese Rupee (NPR)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Nepalese Rupee (NPR)</label>
+            </value>
+            <value>
+                <fullName>New Belarusian Ruble (BYN)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>New Belarusian Ruble (BYN)</label>
+            </value>
+            <value>
+                <fullName>New Bulgarian Lev (BGN)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>New Bulgarian Lev (BGN)</label>
+            </value>
+            <value>
+                <fullName>New Guinea Kina (PGK)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>New Guinea Kina (PGK)</label>
+            </value>
+            <value>
+                <fullName>New Israeli Scheqel (ILS)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>New Israeli Scheqel (ILS)</label>
+            </value>
+            <value>
+                <fullName>New Polish Zloty (PLN)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>New Polish Zloty (PLN)</label>
+            </value>
+            <value>
+                <fullName>New Romanian Lei (RON)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>New Romanian Lei (RON)</label>
+            </value>
+            <value>
+                <fullName>New Taiwan Dollar (TWD)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>New Taiwan Dollar (TWD)</label>
+            </value>
+            <value>
+                <fullName>New Turkish Lira (TRY)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>New Turkish Lira (TRY)</label>
+            </value>
+            <value>
+                <fullName>New Zealand Dollar (NZD)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>New Zealand Dollar (NZD)</label>
+            </value>
+            <value>
+                <fullName>Nicaragua Cordoba Oro (NIO)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Nicaragua Cordoba Oro (NIO)</label>
+            </value>
+            <value>
+                <fullName>Nigerian Naira (NGN)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Nigerian Naira (NGN)</label>
+            </value>
+            <value>
+                <fullName>Norwegian Krone (NOK)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Norwegian Krone (NOK)</label>
+            </value>
+            <value>
+                <fullName>Nuevo Argentine Peso (ARS)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Nuevo Argentine Peso (ARS)</label>
+            </value>
+            <value>
+                <fullName>Pakistan Rupee (PKR)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Pakistan Rupee (PKR)</label>
+            </value>
+            <value>
+                <fullName>Panamanian Balboa (PAB)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Panamanian Balboa (PAB)</label>
+            </value>
+            <value>
+                <fullName>Paraguay Guarani (PYG)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Paraguay Guarani (PYG)</label>
+            </value>
+            <value>
+                <fullName>Peruvian Nuevo Sol (PEN)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Peruvian Nuevo Sol (PEN)</label>
+            </value>
+            <value>
+                <fullName>Peso Uruguayo (UYU)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Peso Uruguayo (UYU)</label>
+            </value>
+            <value>
+                <fullName>Philippine Peso (PHP)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Philippine Peso (PHP)</label>
+            </value>
+            <value>
+                <fullName>Pound Sterling (GBP)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Pound Sterling (GBP)</label>
+            </value>
+            <value>
+                <fullName>Qatari Rial (QAR)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Qatari Rial (QAR)</label>
+            </value>
+            <value>
+                <fullName>Rial Omani (OMR)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Rial Omani (OMR)</label>
+            </value>
+            <value>
+                <fullName>Russian Ruble (RUB)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Russian Ruble (RUB)</label>
+            </value>
+            <value>
+                <fullName>Rwanda Franc (RWF)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Rwanda Franc (RWF)</label>
+            </value>
+            <value>
+                <fullName>Samoan Tala (WST)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Samoan Tala (WST)</label>
+            </value>
+            <value>
+                <fullName>Sao Tome &amp; Principe Dobra (STN)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Sao Tome &amp; Principe Dobra (STN)</label>
+            </value>
+            <value>
+                <fullName>Saudi Riyal (SAR)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Saudi Riyal (SAR)</label>
+            </value>
+            <value>
+                <fullName>Serbian Dinar (RSD)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Serbian Dinar (RSD)</label>
+            </value>
+            <value>
+                <fullName>Seychelles Rupee (SCR)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Seychelles Rupee (SCR)</label>
+            </value>
+            <value>
+                <fullName>Sierra Leone Leone (SLE)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Sierra Leone Leone (SLE)</label>
+            </value>
+            <value>
+                <fullName>Singapore Dollar (SGD)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Singapore Dollar (SGD)</label>
+            </value>
+            <value>
+                <fullName>Solomon Island Dollar (SBD)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Solomon Island Dollar (SBD)</label>
+            </value>
+            <value>
+                <fullName>Somalia Shilling (SOS)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Somalia Shilling (SOS)</label>
+            </value>
+            <value>
+                <fullName>South African Rand (ZAR)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>South African Rand (ZAR)</label>
+            </value>
+            <value>
+                <fullName>South-Korean Won (KRW)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>South-Korean Won (KRW)</label>
+            </value>
+            <value>
+                <fullName>Sri Lanka Rupee (LKR)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Sri Lanka Rupee (LKR)</label>
+            </value>
+            <value>
+                <fullName>St. Helena Pound (SHP)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>St. Helena Pound (SHP)</label>
+            </value>
+            <value>
+                <fullName>Surinamese dollar (SRD)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Surinamese dollar (SRD)</label>
+            </value>
+            <value>
+                <fullName>Swaziland Lilangeni (SZL)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Swaziland Lilangeni (SZL)</label>
+            </value>
+            <value>
+                <fullName>Swedish Krone (SEK)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Swedish Krone (SEK)</label>
+            </value>
+            <value>
+                <fullName>Swiss Franc (CHF)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Swiss Franc (CHF)</label>
+            </value>
+            <value>
+                <fullName>Tanzanian Shilling (TZS)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Tanzanian Shilling (TZS)</label>
+            </value>
+            <value>
+                <fullName>Thai Baht (THB)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Thai Baht (THB)</label>
+            </value>
+            <value>
+                <fullName>Tonga Pa&apos;anga (TOP)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Tonga Pa&apos;anga (TOP)</label>
+            </value>
+            <value>
+                <fullName>Trinidad &amp; Tobago Dollar (TTD)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Trinidad &amp; Tobago Dollar (TTD)</label>
+            </value>
+            <value>
+                <fullName>Tunisian Dinar (TND)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Tunisian Dinar (TND)</label>
+            </value>
+            <value>
+                <fullName>UAE Dirham (AED)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>UAE Dirham (AED)</label>
+            </value>
+            <value>
+                <fullName>Uganda Shilling (UGX)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Uganda Shilling (UGX)</label>
+            </value>
+            <value>
+                <fullName>Ukraine Hryvnia (UAH)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Ukraine Hryvnia (UAH)</label>
+            </value>
+            <value>
+                <fullName>Uzbekistani Som (UZS)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Uzbekistani Som (UZS)</label>
+            </value>
+            <value>
+                <fullName>Vanuatu Vatu (VUV)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Vanuatu Vatu (VUV)</label>
+            </value>
+            <value>
+                <fullName>Venezuelan Bolívar (VEF)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Venezuelan Bolívar (VEF)</label>
+            </value>
+            <value>
+                <fullName>Vietnamese New Dong (VND)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Vietnamese New Dong (VND)</label>
+            </value>
+            <value>
+                <fullName>Yemeni Rial (YER)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Yemeni Rial (YER)</label>
+            </value>
+            <value>
+                <fullName>Yuan Renminbi (CNY)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Yuan Renminbi (CNY)</label>
+            </value>
+            <value>
+                <fullName>Zambian Kwacha (ZMW)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Zambian Kwacha (ZMW)</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

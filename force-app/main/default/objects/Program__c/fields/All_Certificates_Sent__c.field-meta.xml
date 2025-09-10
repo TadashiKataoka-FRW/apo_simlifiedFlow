@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>All_Certificates_Sent__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>Check this box if certificates have been sent to all participants of this event</inlineHelpText>
+    <label>All Certificates Sent</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

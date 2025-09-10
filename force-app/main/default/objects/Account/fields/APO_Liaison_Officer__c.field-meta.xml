@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>APO_Liaison_Officer__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <label>APO Liaison Officer</label>
+    <lookupFilter>
+        <active>true</active>
+        <filterItems>
+            <field>$Source.CountryMaster__c</field>
+            <operation>equals</operation>
+            <valueField>Contact.CountryMaster__c</valueField>
+        </filterItems>
+        <isOptional>false</isOptional>
+    </lookupFilter>
+    <referenceTo>Contact</referenceTo>
+    <relationshipLabel>Accounts</relationshipLabel>
+    <relationshipName>Accounts</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Lookup</type>
+</CustomField>

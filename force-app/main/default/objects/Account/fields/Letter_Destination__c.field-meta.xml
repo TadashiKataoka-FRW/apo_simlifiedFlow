@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Letter_Destination__c</fullName>
+    <label>Letter Destination</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Participants Only</fullName>
+                <default>true</default>
+                <label>Participants Only</label>
+            </value>
+            <value>
+                <fullName>NPO Only</fullName>
+                <default>false</default>
+                <label>NPO Only</label>
+            </value>
+            <value>
+                <fullName>Both Participants and NPO</fullName>
+                <default>false</default>
+                <label>Both Participants and NPO</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

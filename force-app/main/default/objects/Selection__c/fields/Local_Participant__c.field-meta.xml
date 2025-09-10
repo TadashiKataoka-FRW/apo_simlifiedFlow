@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Local_Participant__c</fullName>
+    <formula>Program__r.Hosting_Country__c == Country_of_Residence_Lookup_for_Flow__r.Name || 
+Program__r.Hosting_Country_2__c == Country_of_Residence_Lookup_for_Flow__r.Name</formula>
+    <label>Local Participant?</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

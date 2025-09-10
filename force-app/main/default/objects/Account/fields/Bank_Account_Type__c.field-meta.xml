@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Bank_Account_Type__c</fullName>
+    <inlineHelpText>口座種別</inlineHelpText>
+    <label>Bank Account Type</label>
+    <required>false</required>
+    <trackFeedHistory>true</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>03</fullName>
+                <default>false</default>
+                <label>Checking Account</label>
+            </value>
+            <value>
+                <fullName>SG</fullName>
+                <default>false</default>
+                <label>Savings</label>
+            </value>
+            <value>
+                <fullName>JP9</fullName>
+                <default>false</default>
+                <label>other Account (only for Japan)</label>
+            </value>
+            <value>
+                <fullName>AG</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Agency</label>
+            </value>
+            <value>
+                <fullName>ALC</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Agency Location Code (ALC)</label>
+            </value>
+            <value>
+                <fullName>ANN</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Annuity</label>
+            </value>
+            <value>
+                <fullName>AP</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Application</label>
+            </value>
+            <value>
+                <fullName>JP4</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Assets Account (only for Japan)</label>
+            </value>
+            <value>
+                <fullName>06</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Bond</label>
+            </value>
+            <value>
+                <fullName>BA</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Brokerage Account</label>
+            </value>
+            <value>
+                <fullName>10</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Business Account</label>
+            </value>
+            <value>
+                <fullName>CM</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Cash Management</label>
+            </value>
+            <value>
+                <fullName>CB</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Charge Back Account for Returns</label>
+            </value>
+            <value>
+                <fullName>CDM</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Controlled Disbursement Master Account</label>
+            </value>
+            <value>
+                <fullName>CDS</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Controlled Disbursement Sub Account</label>
+            </value>
+            <value>
+                <fullName>9</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Corporate Controlled Retirement Account Vested Interest</label>
+            </value>
+            <value>
+                <fullName>CC</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Credit Card</label>
+            </value>
+            <value>
+                <fullName>CRU</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Credit Union</label>
+            </value>
+            <value>
+                <fullName>Current (当座)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Current (当座)</label>
+            </value>
+            <value>
+                <fullName>DC</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Debit Card</label>
+            </value>
+            <value>
+                <fullName>DA</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Demand Deposit</label>
+            </value>
+            <value>
+                <fullName>14</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Employee Retirement Account (401K)</label>
+            </value>
+            <value>
+                <fullName>EPC</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Enriched Plan Contract Number</label>
+            </value>
+            <value>
+                <fullName>EC</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Existing Carrier</label>
+            </value>
+            <value>
+                <fullName>FCA</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Foreign Currency Account</label>
+            </value>
+            <value>
+                <fullName>2</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Group Number</label>
+            </value>
+            <value>
+                <fullName>8</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Individual Retirement Account (IRA) Vested Interest Net Cash</label>
+            </value>
+            <value>
+                <fullName>7</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Individual Retirement Acct. Vested Interest at Market Value</label>
+            </value>
+            <value>
+                <fullName>13</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Life Insurance Account - Net Cash Value</label>
+            </value>
+            <value>
+                <fullName>07</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Life Insurance Face Value</label>
+            </value>
+            <value>
+                <fullName>LTD</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Long-term Disability Policy Number</label>
+            </value>
+            <value>
+                <fullName>4</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Money Market Fund</label>
+            </value>
+            <value>
+                <fullName>MUT</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Mutual Fund</label>
+            </value>
+            <value>
+                <fullName>Z</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Mutually Defined</label>
+            </value>
+            <value>
+                <fullName>1</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>New Business Account</label>
+            </value>
+            <value>
+                <fullName>Ordinary (普通)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Ordinary (普通)</label>
+            </value>
+            <value>
+                <fullName>3</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Policy Number</label>
+            </value>
+            <value>
+                <fullName>PRI</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Primary Bank</label>
+            </value>
+            <value>
+                <fullName>REL</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Relationship Summary Account</label>
+            </value>
+            <value>
+                <fullName>08</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Retirement Account - Vested Interest</label>
+            </value>
+            <value>
+                <fullName>6</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Retirement Account Vested Interest Net Cash Value</label>
+            </value>
+            <value>
+                <fullName>5</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Retirement Account Vested Interest at Market Value</label>
+            </value>
+            <value>
+                <fullName>RD</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Return Items on Demand Deposit Account</label>
+            </value>
+            <value>
+                <fullName>RS</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Return Items on Savings Account</label>
+            </value>
+            <value>
+                <fullName>SKA</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Safekeeping (Custody) Account</label>
+            </value>
+            <value>
+                <fullName>05</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Stock</label>
+            </value>
+            <value>
+                <fullName>12</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Stocks and Bonds Account</label>
+            </value>
+            <value>
+                <fullName>01</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Time Deposit</label>
+            </value>
+            <value>
+                <fullName>11</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Trust Fund Account</label>
+            </value>
+            <value>
+                <fullName>ZB2</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Zero Balance Affiliate Account</label>
+            </value>
+            <value>
+                <fullName>ZB1</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Zero Balance Master Account</label>
+            </value>
+            <value>
+                <fullName>a</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>a</label>
+            </value>
+            <value>
+                <fullName>other Account (only for Japan)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>other Account (only for Japan)</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

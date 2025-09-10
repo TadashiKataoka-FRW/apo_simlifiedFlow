@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>APO_Staff_cannot_undo_NPO_Approval</fullName>
+    <active>false</active>
+    <errorConditionFormula>$Profile.Name = &quot;APO Staff&quot; &amp;&amp; (ISPICKVAL(Status__c,&quot;Applying&quot;) || ISPICKVAL(Status__c,&quot;Selected by NPO&quot;))</errorConditionFormula>
+    <errorDisplayField>Status__c</errorDisplayField>
+    <errorMessage>Only NPO Staff may approve or undo approvals for this stage.</errorMessage>
+</ValidationRule>

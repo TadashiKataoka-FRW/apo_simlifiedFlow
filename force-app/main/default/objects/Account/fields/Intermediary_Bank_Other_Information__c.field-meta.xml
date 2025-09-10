@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Intermediary_Bank_Other_Information__c</fullName>
+    <externalId>false</externalId>
+    <inlineHelpText>Please input any specific information related to the Intermediary Bank Account.</inlineHelpText>
+    <label>Intermediary Bank: Other Information</label>
+    <length>120</length>
+    <required>false</required>
+    <trackFeedHistory>true</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

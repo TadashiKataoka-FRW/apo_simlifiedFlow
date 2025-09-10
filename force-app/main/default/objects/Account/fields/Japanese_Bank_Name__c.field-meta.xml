@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Japanese_Bank_Name__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <label>Bank Name</label>
+    <referenceTo>Bank_Master__c</referenceTo>
+    <relationshipLabel>People and Organizations</relationshipLabel>
+    <relationshipName>People_and_Organizations</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Lookup</type>
+</CustomField>

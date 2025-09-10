@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Respondent_Formula__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF( NOT(ISBLANK( Respondent_OIC__c )) , Respondent_OIC__r.Full_Name__c ,  
+IF( Respondent__r.IsPersonAccount , Respondent__r.PersonContact.FirstName + Respondent__r.PersonContact.LastName ,  Respondent__r.Name  
+))</formula>
+    <label>Respondent (Formula)</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

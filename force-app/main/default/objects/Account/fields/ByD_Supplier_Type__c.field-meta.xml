@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ByD_Supplier_Type__c</fullName>
+    <label>ByD Supplier Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>105</fullName>
+                <default>false</default>
+                <label>RP(Organization)</label>
+            </value>
+            <value>
+                <fullName>106</fullName>
+                <default>true</default>
+                <label>RP(Individual)</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

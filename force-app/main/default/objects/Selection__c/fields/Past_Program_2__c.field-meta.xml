@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Past_Program_2__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <label>Past Program #2</label>
+    <referenceTo>Program__c</referenceTo>
+    <relationshipLabel>Selection (Past Program #2)</relationshipLabel>
+    <relationshipName>Selection2</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

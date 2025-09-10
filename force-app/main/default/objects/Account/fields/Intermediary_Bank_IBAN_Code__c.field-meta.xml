@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Intermediary_Bank_IBAN_Code__c</fullName>
+    <externalId>false</externalId>
+    <inlineHelpText>Maximum of 34-digit code containing capitalized alphabets and numeric characters to identify a bank account. Please be aware that fund transfers to countries that require IBAN codes cannot be made without the full IBAN code.</inlineHelpText>
+    <label>Intermediary Bank IBAN Code</label>
+    <length>120</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

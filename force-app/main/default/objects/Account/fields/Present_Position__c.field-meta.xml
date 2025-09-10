@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Present_Position__c</fullName>
+    <label>Present Position</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Secretary</fullName>
+                <default>false</default>
+                <label>Secretary</label>
+            </value>
+            <value>
+                <fullName>Additional Secretary</fullName>
+                <default>false</default>
+                <label>Additional Secretary</label>
+            </value>
+            <value>
+                <fullName>Secretary of State</fullName>
+                <default>false</default>
+                <label>Secretary of State</label>
+            </value>
+            <value>
+                <fullName>Under Secretary of State</fullName>
+                <default>false</default>
+                <label>Under Secretary of State</label>
+            </value>
+            <value>
+                <fullName>Permanent Secretary</fullName>
+                <default>false</default>
+                <label>Permanent Secretary</label>
+            </value>
+            <value>
+                <fullName>Chairman</fullName>
+                <default>false</default>
+                <label>Chairman</label>
+            </value>
+            <value>
+                <fullName>President</fullName>
+                <default>false</default>
+                <label>President</label>
+            </value>
+            <value>
+                <fullName>Managing Director</fullName>
+                <default>false</default>
+                <label>Managing Director</label>
+            </value>
+            <value>
+                <fullName>Deputy Managing Director</fullName>
+                <default>false</default>
+                <label>Deputy Managing Director</label>
+            </value>
+            <value>
+                <fullName>Executive Director</fullName>
+                <default>false</default>
+                <label>Executive Director</label>
+            </value>
+            <value>
+                <fullName>Acting President</fullName>
+                <default>false</default>
+                <label>Acting President</label>
+            </value>
+            <value>
+                <fullName>Senior Joint Secretary</fullName>
+                <default>false</default>
+                <label>Senior Joint Secretary</label>
+            </value>
+            <value>
+                <fullName>Joint Secretary</fullName>
+                <default>false</default>
+                <label>Joint Secretary</label>
+            </value>
+            <value>
+                <fullName>Director General</fullName>
+                <default>false</default>
+                <label>Director General</label>
+            </value>
+            <value>
+                <fullName>Deputy Director General</fullName>
+                <default>false</default>
+                <label>Deputy Director General</label>
+            </value>
+            <value>
+                <fullName>Chief Executive Officer</fullName>
+                <default>false</default>
+                <label>Chief Executive Officer</label>
+            </value>
+            <value>
+                <fullName>Chief</fullName>
+                <default>false</default>
+                <label>Chief</label>
+            </value>
+            <value>
+                <fullName>Regional Director</fullName>
+                <default>false</default>
+                <label>Regional Director</label>
+            </value>
+            <value>
+                <fullName>General Manager</fullName>
+                <default>false</default>
+                <label>General Manager</label>
+            </value>
+            <value>
+                <fullName>Director</fullName>
+                <default>false</default>
+                <label>Director</label>
+            </value>
+            <value>
+                <fullName>Manager</fullName>
+                <default>false</default>
+                <label>Manager</label>
+            </value>
+            <value>
+                <fullName>Section Officer</fullName>
+                <default>false</default>
+                <label>Section Officer</label>
+            </value>
+            <value>
+                <fullName>Assistant Manager</fullName>
+                <default>false</default>
+                <label>Assistant Manager</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

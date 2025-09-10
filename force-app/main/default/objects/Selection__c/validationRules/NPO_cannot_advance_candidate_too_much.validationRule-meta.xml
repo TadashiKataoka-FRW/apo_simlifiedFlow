@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>NPO_cannot_advance_candidate_too_much</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    $Profile.Name = &quot;NPO Staff Member&quot;,
+    ISCHANGED(Status__c),
+    NOT(
+        ISPICKVAL(Status__c, &quot;Applying&quot;) ||
+        ISPICKVAL(Status__c, &quot;Not Selected&quot;) ||
+        ISPICKVAL(Status__c, &quot;Selected by NPO&quot;)
+    )
+)</errorConditionFormula>
+    <errorDisplayField>Status__c</errorDisplayField>
+    <errorMessage>NPOs cannot advance a candidate past the &quot;Selected by NPO&quot; stage.</errorMessage>
+</ValidationRule>

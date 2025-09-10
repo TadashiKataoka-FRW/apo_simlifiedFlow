@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Status_GMB_WSM_LOM__c</fullName>
+    <label>Institutional Program</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Not Selected</fullName>
+                <default>false</default>
+                <label>Not Selected</label>
+            </value>
+            <value>
+                <fullName>Applying</fullName>
+                <default>false</default>
+                <label>Applying</label>
+            </value>
+            <value>
+                <fullName>Selected by OIC</fullName>
+                <default>false</default>
+                <label>Selected by OIC</label>
+            </value>
+            <value>
+                <fullName>Selected by EXO</fullName>
+                <default>false</default>
+                <label>Selected by EXO</label>
+            </value>
+            <value>
+                <fullName>Survay Sent</fullName>
+                <default>false</default>
+                <label>Survay Sent</label>
+            </value>
+            <value>
+                <fullName>Survay Answerd</fullName>
+                <default>false</default>
+                <label>Survay Answerd</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

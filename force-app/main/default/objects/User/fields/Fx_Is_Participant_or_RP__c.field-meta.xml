@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Fx_Is_Participant_or_RP__c</fullName>
+    <formula>OR( 
+Profile.Name = &quot;Participant&quot;,
+Profile.Name = &quot;Resource Person&quot;
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Is Participant or RP</label>
+    <type>Checkbox</type>
+</CustomField>

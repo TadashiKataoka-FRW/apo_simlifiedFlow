@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Actions_Taken__c</fullName>
+    <description>Actions Taken After Previous Participation</description>
+    <inlineHelpText>If you participated in any other APO projects in the past 5 years, please detail the follow-up actions you took after participation and how those actions benefited you, your organization, and your country. 
+Candidates who fail to report follow-up actions after previous project attendance will not be selected.</inlineHelpText>
+    <label>Actions Taken</label>
+    <length>20000</length>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

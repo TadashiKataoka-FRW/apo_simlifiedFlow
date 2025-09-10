@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Certificate_Mailing_List_Revision</fullName>
+    <columns>NAME</columns>
+    <columns>Program__c</columns>
+    <columns>Status__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Status__c</field>
+        <operation>equals</operation>
+        <value>Survey Sent,Survey Answered,Certificate Sent</value>
+    </filters>
+    <filters>
+        <field>LAc_Sent__c</field>
+        <operation>equals</operation>
+        <value>1</value>
+    </filters>
+    <label>Certificate Mailing List(Revision)</label>
+</ListView>

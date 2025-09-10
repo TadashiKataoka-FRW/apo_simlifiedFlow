@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Candidate_Selected__c</fullName>
+    <formula>NOT(ISPICKVAL( Status__c , &quot;Not Selected&quot;) || (ISPICKVAL( Status__c , &quot;Applying&quot;)) || (ISPICKVAL( Status__c , &quot;Selected by NPO&quot;)) || (ISPICKVAL( Status__c , &quot;Selected by OIC&quot;)) || (ISPICKVAL( Status__c , &quot;Selected by the APO Committee&quot;)))</formula>
+    <label>Candidate Selected?</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

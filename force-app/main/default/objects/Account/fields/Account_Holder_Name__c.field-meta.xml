@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Account_Holder_Name__c</fullName>
+    <externalId>false</externalId>
+    <inlineHelpText>口座名義。If the Account Holder Name is different from your name, 1) please explain the reason and relationship in the Other Information and 2) please write the Address and Country of the Account Holder.
+Please input by half-width katakana, capitalized alphabets, numeric characters, and following symbols ()’-+,./:? Space. Do not use small katakana characters (Please replace &quot;ｯ ｬ ｭ ｮ&quot; with &quot;ﾂ ﾔ ﾕ ﾖ&quot; ).</inlineHelpText>
+    <label>Account Holder Name</label>
+    <length>60</length>
+    <required>false</required>
+    <trackFeedHistory>true</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

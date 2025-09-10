@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Test</fullName>
+    <columns>NAME</columns>
+    <columns>CambodiaPublishFlag__c</columns>
+    <columns>ChinaPublishFlag__c</columns>
+    <columns>IndiaPublishFlag__c</columns>
+    <columns>IndonesiaPublishFlag__c</columns>
+    <columns>JapanPublishFlag__c</columns>
+    <columns>Lao_PDRPublishFlag__c</columns>
+    <columns>MalaysiaPublishFlag__c</columns>
+    <columns>MongoliaPublishFlag__c</columns>
+    <columns>PakistanPublishFlag__c</columns>
+    <columns>PhilippinesPublishFlag__c</columns>
+    <columns>SingaporePublishFlag__c</columns>
+    <columns>Sri_LankaPublishFlag__c</columns>
+    <columns>UPDATEDBY_USER</columns>
+    <columns>CREATEDBY_USER</columns>
+    <filterScope>Everything</filterScope>
+    <label>Test</label>
+    <sharedTo>
+        <group>APO</group>
+    </sharedTo>
+</ListView>
